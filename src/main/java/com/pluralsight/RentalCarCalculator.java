@@ -7,7 +7,7 @@ public class RentalCarCalculator {
     public static void main(String[] args) {
 
         Scanner RCC = new Scanner(System.in);
-
+        double basePrice = 29.99;
         // Ask for pick-up date and store in variable pickUp
         System.out.println("State your pick up date");
         String pickUp = RCC.nextLine();
@@ -29,6 +29,10 @@ public class RentalCarCalculator {
         else {
             System.out.println(" Your total is " + subtotal);
         }
+
+        System.out.println("Base price $ ");
+        System.out.println("Option COst $ " + subtotal);
+        System.out.println(" Total cost $ " + total);
 
     }
 public static double options (double total){
